@@ -1,0 +1,74 @@
+__pycache__/ 
+*.pt 
+*.bin 
+.venv/ 
+*.log 
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Hugging Face model cache
+# =========================
+hf_cache/
+.cache/
+models--*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# Sensitive local configuration
+# =========================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# =========================
+# Local IDE and OS files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Local logs
+# =========================
+*.log
+
+# =========================
+# Local datasets
+# =========================
+data/raw/
+data/processed/
+data/generated/
+data/annotation/
+
+# =========================
+# Temporary test files
+# =========================
+integration_test.jsonl
+
+
+# =========================
+# Experimental results excluded from public repository
+# =========================
+results/detection/
+results/rewrites/
+results/tables/
